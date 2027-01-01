@@ -11,7 +11,7 @@ metadata:
     sentinel.io/branch: "main"
     sentinel.io/auto-merge: "true"
 spec:
-  replicas: 3
+  replicas: 5
   selector:
     matchLabels:
       app: inventory-api
@@ -41,8 +41,8 @@ spec:
               value: "8080"
           resources:
             requests:
-              cpu: 50m
-              memory: 64Mi
+              cpu: 100m
+              memory: 128Mi
             limits:
               cpu: 500m
               memory: 256Mi
